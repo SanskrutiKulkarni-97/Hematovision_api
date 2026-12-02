@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.env
+storage/
+test.db
+.pytest_cache/
+tests/
+static/
+templates/
+app.py
+hemato_model.h5

@@ -1,0 +1,16 @@
+tf_venv/
+__pycache__/
+*.pyc
+
+.env
+venv/
+*.h5
+
+storage/
+
+test.db
+.pytest_cache/
+
+.git-old/
+legacy/
+*.csv
