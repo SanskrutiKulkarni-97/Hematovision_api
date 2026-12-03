@@ -37,7 +37,7 @@ def get_model():
 def preprocess(image_bytes: bytes) -> np.ndarray:
     img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
     img = img.resize(IMG_SIZE, Image.NEAREST)
-    arr = np.asarray(img, dtype=np.float32) / 255.0
+    arr = np.asarray(img, dtype=np.float32) / 127.5 - 1.0  # MobileNetV2 scaling: pixels to [-1, 1]
     return np.expand_dims(arr, axis=0)
 
 

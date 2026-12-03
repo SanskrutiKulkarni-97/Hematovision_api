@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 REDIS_URL = os.getenv("REDIS_URL", "redis://localhost:6379/0")
-MODEL_VERSION = "v1"
+MODEL_VERSION = "v2"
 CACHE_TTL_SECONDS = 7 * 24 * 60 * 60  # 7 days
 
 redis_client = redis.Redis.from_url(REDIS_URL, decode_responses=True)
