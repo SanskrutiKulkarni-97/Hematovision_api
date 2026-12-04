@@ -23,7 +23,7 @@ services:
 
   api:
     build: .
-    image: hematovision:latest
+    image: ${IMAGE:-hematovision:latest}
     env_file: .env
     environment:
       DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/hematovision
@@ -40,7 +40,7 @@ services:
 
   worker:
     build: .
-    image: hematovision:latest
+    image: ${IMAGE:-hematovision:latest}
     command: celery -A celery_app worker --loglevel=info --concurrency=1
     env_file: .env
     environment:
