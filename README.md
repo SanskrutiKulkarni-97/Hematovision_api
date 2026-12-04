@@ -4,7 +4,7 @@
 
 A production-style backend that serves a **MobileNetV2 white-blood-cell classifier** (eosinophil, lymphocyte, monocyte, neutrophil). Users sign up, upload a blood-smear image, and get a prediction. Inference runs in a background worker, repeat images are answered from a Redis cache, and every push to `main` is tested and deployed to AWS automatically.
 
-**Live API docs:** http://54.79.182.23:8000/docs
+**Live API docs:** http://54.79.182.23:8000/docs (may be offline when the EC2 instance is stopped to save costs)
 
 ## Architecture
 
